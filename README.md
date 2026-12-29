@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة google_auth للغة APL
 
 مصادقة جوجل. كلمات عربية للغة APL تلف حزمة Python الحقيقية `google.auth`.
